@@ -437,69 +437,6 @@ a {
   color: var(--muted);
 }
 
-/* Meet the developer */
-.dev-card {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  max-width: 640px;
-  margin: 0 auto;
-  padding: 26px 28px;
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-}
-
-.dev-card img {
-  flex: none;
-  width: 92px;
-  height: 92px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid var(--jade-soft);
-}
-
-.dev-label {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--jade);
-}
-
-.dev-name {
-  margin-top: 2px;
-  font-size: 19px;
-  font-weight: 600;
-}
-
-.dev-role {
-  font-size: 14px;
-  color: var(--muted);
-}
-
-.dev-bio {
-  margin-top: 8px;
-  font-size: 14.5px;
-  color: var(--muted);
-  line-height: 1.55;
-}
-
-.dev-connect {
-  margin-top: 8px;
-  font-size: 14.5px;
-  color: var(--muted);
-}
-
-.dev-connect a {
-  color: var(--jade);
-  font-weight: 600;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(14, 122, 99, 0.35);
-}
-
-.dev-connect a:hover {
-  border-color: var(--jade);
-}
-
 /* FAQ */
 .faq-layout {
   display: grid;
@@ -640,16 +577,6 @@ a {
   border-color: var(--jade);
 }
 
-.footer-mail {
-  font-size: 15px;
-  font-weight: 500;
-  text-decoration: none;
-  color: var(--ink);
-}
-
-.footer-mail:hover {
-  color: var(--jade);
-}
 
 .social {
   display: flex;
@@ -683,10 +610,13 @@ a {
   fill: currentColor;
 }
 
-.footer-bottom {
+.footer-bottom p {
   padding-top: 20px;
-  padding-bottom: 26px;
   border-top: 1px solid var(--line);
+}
+
+.footer-bottom {
+  padding-bottom: 26px;
   text-align: center;
   font-size: 13.5px;
   color: var(--muted);
@@ -855,11 +785,6 @@ a {
     display: block;
   }
 
-  .dev-card {
-    flex-direction: column;
-    text-align: center;
-    padding: 26px 22px;
-  }
 
   .cta {
     min-height: 360px;
