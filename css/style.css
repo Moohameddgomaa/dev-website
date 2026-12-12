@@ -937,3 +937,28 @@ a {
   font-size: 13.5px;
   font-weight: 700;
 }
+
+/* Our work: heading and its groups */
+.work-intro {
+  padding-bottom: 0;
+}
+
+.work-intro .section-head {
+  margin-bottom: 56px;
+}
+
+.work-group {
+  padding: 72px 0;
+}
+
+.work-intro + .work-group {
+  border-top: 1px solid var(--line);
+}
+
+.sub-head {
+  margin-bottom: 32px;
+}
+
+.sub-head h2 {
+  font-size: clamp(24px, 2.6vw, 30px);
+}
