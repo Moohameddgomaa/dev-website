@@ -902,3 +902,38 @@ a {
     transition: none !important;
   }
 }
+
+/* Coming-soon card (Desktop Applications) */
+.soon-panel {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 7;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(160deg, #eaf0ed, #d2e0da);
+  color: var(--jade-deep);
+  margin: 0;
+}
+
+.soon-panel h3 {
+  font-size: clamp(26px, 4vw, 40px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.soon-card .work-body {
+  padding: 20px 26px;
+}
+
+.soon-card .work-actions {
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.soon-badge {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--jade-soft);
+  color: var(--jade-deep);
+  font-size: 13.5px;
+  font-weight: 700;
+}
